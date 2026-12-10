@@ -1,41 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display version="2.0.0">
   <name>SOE HT $(UUT)</name>
-  <width>750</width>
-  <height>740</height>
-  <widget type="group" version="3.0.0">
-    <name>SYSTEM</name>
-    <x>10</x>
-    <y>10</y>
-    <width>880</width>
-    <height>910</height>
-    <style>3</style>
-    <transparent>true</transparent>
-    <widget type="label" version="2.0.0">
-      <name>TITLE_1</name>
-      <text>SOE HT $(UUT)</text>
-      <width>330</width>
-      <height>50</height>
-      <font>
-        <font name="Header 2" family="Liberation Sans" style="BOLD" size="18.0">
-        </font>
-      </font>
-      <vertical_alignment>1</vertical_alignment>
-    </widget>
-    <widget type="combo" version="2.0.0">
-      <name>Combo Box</name>
-      <pv_name>${UUT}:SOE:MON_RL</pv_name>
-      <x>50</x>
-      <y>60</y>
-      <width>110</width>
-    </widget>
-  </widget>
+  <width>1583</width>
+  <height>1140</height>
   <widget type="table" version="2.0.0">
-    <name>Table</name>
+    <name>SOE HT TABLE</name>
     <pv_name>${UUT}:SOE_HLD:TAB:Tbl</pv_name>
     <x>10</x>
-    <y>120</y>
-    <width>1910</width>
+    <y>200</y>
+    <width>1573</width>
     <height>930</height>
     <columns>
       <column>
@@ -53,22 +26,22 @@
       </column>
       <column>
         <name>PV_ID</name>
-        <width>100</width>
+        <width>75</width>
         <editable>true</editable>
       </column>
       <column>
         <name>OFFSET_US</name>
-        <width>100</width>
+        <width>75</width>
         <editable>true</editable>
       </column>
       <column>
         <name>CLIDAT</name>
-        <width>100</width>
+        <width>75</width>
         <editable>true</editable>
       </column>
       <column>
         <name>TIMESTAMP</name>
-        <width>200</width>
+        <width>150</width>
         <editable>true</editable>
       </column>
       <column>
@@ -83,12 +56,12 @@
       </column>
       <column>
         <name>DI1</name>
-        <width>100</width>
+        <width>75</width>
         <editable>true</editable>
       </column>
       <column>
         <name>DI2</name>
-        <width>100</width>
+        <width>75</width>
         <editable>true</editable>
       </column>
       <column>
@@ -113,7 +86,7 @@
       </column>
       <column>
         <name>WRVS</name>
-        <width>60</width>
+        <width>50</width>
         <editable>true</editable>
       </column>
       <column>
@@ -123,24 +96,212 @@
       </column>
       <column>
         <name>WRUS</name>
-        <width>200</width>
+        <width>150</width>
         <editable>true</editable>
       </column>
     </columns>
-    <selection_pv>TST:Tbl</selection_pv>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>Latest KBUF</name>
+    <x>810</x>
+    <y>40</y>
+    <width>450</width>
+    <height>90</height>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_1</name>
+      <pv_name>${UUT}:SOE:KBUF:INDEX</pv_name>
+      <x>12</x>
+      <y>32</y>
+      <width>70</width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label</name>
+      <text>IB</text>
+      <x>12</x>
+      <y>12</y>
+      <width>80</width>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_3</name>
+      <pv_name>${UUT}:SOE:KBUF:WRT0</pv_name>
+      <x>92</x>
+      <y>32</y>
+      <width>150</width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_2</name>
+      <text>WRT0</text>
+      <x>92</x>
+      <y>12</y>
+      <width>80</width>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_4</name>
+      <pv_name>${UUT}:SOE:KBUF:WRT1</pv_name>
+      <x>252</x>
+      <y>32</y>
+      <width>160</width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_3</name>
+      <text>WRT1</text>
+      <x>252</x>
+      <y>12</y>
+      <width>80</width>
+    </widget>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>Sample Composition</name>
+    <x>300</x>
+    <y>40</y>
+    <width>510</width>
+    <height>120</height>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_8</name>
+      <pv_name>pva://${UUT}:SMPL/SP_INDEX</pv_name>
+      <x>242</x>
+      <y>62</y>
+      <width>70</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_9</name>
+      <pv_name>pva://${UUT}:SMPL/SP_COUNT</pv_name>
+      <x>242</x>
+      <y>32</y>
+      <width>70</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_5</name>
+      <text>SP32</text>
+      <x>242</x>
+      <y>5</y>
+      <width>70</width>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_10</name>
+      <pv_name>pva://${UUT}:SMPL/AI_COUNT</pv_name>
+      <x>82</x>
+      <y>32</y>
+      <width>70</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_11</name>
+      <pv_name>pva://${UUT}:SMPL/DI_COUNT</pv_name>
+      <x>162</x>
+      <y>32</y>
+      <width>70</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_12</name>
+      <pv_name>pva://${UUT}:SMPL/DI_INDEX</pv_name>
+      <x>162</x>
+      <y>62</y>
+      <width>70</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_6</name>
+      <text>AI16</text>
+      <x>82</x>
+      <y>5</y>
+      <width>70</width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_7</name>
+      <text>DI32</text>
+      <x>162</x>
+      <y>5</y>
+      <width>70</width>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_8</name>
+      <text>Count</text>
+      <x>22</x>
+      <y>32</y>
+      <width>60</width>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_9</name>
+      <text>Index</text>
+      <x>22</x>
+      <y>62</y>
+      <width>60</width>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_11</name>
+      <text>0</text>
+      <x>82</x>
+      <y>62</y>
+      <width>70</width>
+      <background_color>
+        <color name="Read_Background" red="240" green="240" blue="240">
+        </color>
+      </background_color>
+      <transparent>false</transparent>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_12</name>
+      <text>SSB</text>
+      <x>322</x>
+      <y>5</y>
+      <width>70</width>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_13</name>
+      <pv_name>pva://${UUT}:SMPL/SSB</pv_name>
+      <x>322</x>
+      <y>32</y>
+      <width>70</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>Label_13</name>
+      <text>NSAM</text>
+      <x>402</x>
+      <y>5</y>
+      <width>70</width>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>Text Update_14</name>
+      <pv_name>pva://${UUT}:SMPL/NSAM</pv_name>
+      <x>402</x>
+      <y>32</y>
+      <width>70</width>
+      <horizontal_alignment>2</horizontal_alignment>
+    </widget>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>TITLE_1</name>
+    <text>SOE HT $(UUT)</text>
+    <x>10</x>
+    <y>10</y>
+    <width>330</width>
+    <height>30</height>
+    <font>
+      <font name="Header 2" family="Liberation Sans" style="BOLD" size="18.0">
+      </font>
+    </font>
+    <vertical_alignment>1</vertical_alignment>
   </widget>
   <widget type="group" version="3.0.0">
     <name>Control</name>
-    <x>1470</x>
-    <y>10</y>
-    <width>250</width>
-    <height>120</height>
+    <y>40</y>
+    <width>150</width>
+    <height>160</height>
     <widget type="bool_button" version="2.0.0">
-      <name>Boolean Button</name>
+      <name>Boolean Button_1</name>
       <pv_name>${UUT}:SOE:RUNSTOP</pv_name>
       <x>3</x>
       <y>12</y>
-      <height>50</height>
+      <width>111</width>
+      <height>40</height>
       <off_label>RUN</off_label>
       <on_label>STOP</on_label>
       <actions>
@@ -157,200 +318,121 @@
       </actions>
     </widget>
     <widget type="textupdate" version="2.0.0">
-      <name>Text Update</name>
+      <name>Text Update_2</name>
       <pv_name>${UUT}:SOE:UPDATES</pv_name>
-      <x>103</x>
-      <y>72</y>
+      <x>3</x>
+      <y>62</y>
       <width>111</width>
     </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_10</name>
-      <text>UPDATES</text>
+    <widget type="combo" version="2.0.0">
+      <name>Combo Box_1</name>
+      <pv_name>${UUT}:SOE:MON_RL</pv_name>
       <x>3</x>
-      <y>72</y>
-      <width>70</width>
+      <y>92</y>
+      <width>110</width>
     </widget>
   </widget>
   <widget type="group" version="3.0.0">
-    <name>Latest KBUF</name>
-    <x>970</x>
-    <y>10</y>
-    <width>480</width>
-    <height>110</height>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_1</name>
-      <pv_name>${UUT}:SOE:KBUF:INDEX</pv_name>
-      <x>12</x>
-      <y>42</y>
-      <width>70</width>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label</name>
-      <text>IB</text>
-      <x>12</x>
+    <name>Capture</name>
+    <macros>
+      <UUT>${BASE_UUT}</UUT>
+    </macros>
+    <x>150</x>
+    <y>40</y>
+    <width>150</width>
+    <height>140</height>
+    <widget type="bool_button" version="2.0.0">
+      <name>Stream Start</name>
+      <pv_name>${UUT}:MODE:CONTINUOUS</pv_name>
+      <x>3</x>
       <y>12</y>
-      <width>80</width>
-      <height>30</height>
+      <width>110</width>
+      <height>40</height>
+      <off_label>START</off_label>
+      <on_label>STOP</on_label>
+      <font>
+        <font name="Default Bold" family="Liberation Sans" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <rules>
+        <rule name="DISABLE" prop_id="enabled" out_exp="true">
+          <exp bool_exp="pv0&gt;0">
+            <expression>False</expression>
+          </exp>
+          <pv_name>${UUT}:MODE:TRANS_ACT:STATE</pv_name>
+        </rule>
+      </rules>
+      <border_alarm_sensitive>$(SHOW_ALARM=1)</border_alarm_sensitive>
     </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_3</name>
-      <pv_name>${UUT}:SOE:KBUF:WRT0</pv_name>
-      <x>102</x>
-      <y>42</y>
-      <width>150</width>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_2</name>
-      <text>WRT0</text>
-      <x>102</x>
-      <y>12</y>
-      <width>80</width>
-      <height>30</height>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_4</name>
-      <pv_name>${UUT}:SOE:KBUF:WRT1</pv_name>
-      <x>272</x>
-      <y>42</y>
-      <width>160</width>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_3</name>
-      <text>WRT1</text>
-      <x>272</x>
-      <y>12</y>
-      <width>80</width>
-      <height>30</height>
-    </widget>
-  </widget>
-  <widget type="group" version="3.0.0">
-    <name>Sample Composition</name>
-    <x>310</x>
-    <y>10</y>
-    <width>650</width>
-    <height>120</height>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_8</name>
-      <pv_name>pva://${UUT}:SMPL/SP_INDEX</pv_name>
-      <x>302</x>
+    <widget type="group" version="3.0.0">
+      <name>CSTATE</name>
+      <x>3</x>
       <y>62</y>
-      <width>70</width>
-      <height>30</height>
-      <horizontal_alignment>2</horizontal_alignment>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_9</name>
-      <pv_name>pva://${UUT}:SMPL/SP_COUNT</pv_name>
-      <x>302</x>
-      <y>32</y>
-      <width>70</width>
-      <height>30</height>
-      <horizontal_alignment>2</horizontal_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_5</name>
-      <text>SP32</text>
-      <x>312</x>
-      <y>2</y>
-      <width>70</width>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_10</name>
-      <pv_name>pva://${UUT}:SMPL/AI_COUNT</pv_name>
-      <x>142</x>
-      <y>32</y>
-      <width>70</width>
-      <height>30</height>
-      <horizontal_alignment>2</horizontal_alignment>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_11</name>
-      <pv_name>pva://${UUT}:SMPL/DI_COUNT</pv_name>
-      <x>222</x>
-      <y>32</y>
-      <width>70</width>
-      <height>30</height>
-      <horizontal_alignment>2</horizontal_alignment>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_12</name>
-      <pv_name>pva://${UUT}:SMPL/DI_INDEX</pv_name>
-      <x>222</x>
-      <y>62</y>
-      <width>70</width>
-      <height>30</height>
-      <horizontal_alignment>2</horizontal_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_6</name>
-      <text>AI16</text>
-      <x>142</x>
-      <y>2</y>
-      <width>70</width>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_7</name>
-      <text>DI32</text>
-      <x>222</x>
-      <y>2</y>
-      <width>70</width>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_8</name>
-      <text>Count</text>
-      <x>32</x>
-      <y>32</y>
-      <width>70</width>
-      <height>30</height>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_9</name>
-      <text>Index</text>
-      <x>32</x>
-      <y>62</y>
-      <width>70</width>
-      <height>30</height>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_11</name>
-      <text>0</text>
-      <x>142</x>
-      <y>62</y>
-      <width>70</width>
-      <height>30</height>
-      <horizontal_alignment>2</horizontal_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_12</name>
-      <text>SSB</text>
-      <x>442</x>
-      <y>2</y>
-      <width>70</width>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_13</name>
-      <pv_name>pva://${UUT}:SMPL/SSB</pv_name>
-      <x>432</x>
-      <y>32</y>
-      <width>70</width>
-      <height>30</height>
-      <horizontal_alignment>2</horizontal_alignment>
-    </widget>
-    <widget type="label" version="2.0.0">
-      <name>Label_13</name>
-      <text>NSAM</text>
-      <x>532</x>
-      <y>2</y>
-      <width>70</width>
-    </widget>
-    <widget type="textupdate" version="2.0.0">
-      <name>Text Update_14</name>
-      <pv_name>pva://${UUT}:SMPL/NSAM</pv_name>
-      <x>532</x>
-      <y>32</y>
-      <width>70</width>
-      <height>30</height>
-      <horizontal_alignment>2</horizontal_alignment>
+      <width>110</width>
+      <height>40</height>
+      <style>3</style>
+      <transparent>true</transparent>
+      <widget type="label" version="2.0.0">
+        <name>Cstate Label</name>
+        <text>CSTATE</text>
+        <font>
+          <font name="Header 3" family="Liberation Sans" style="BOLD" size="16.0">
+          </font>
+        </font>
+        <background_color>
+          <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+          </color>
+        </background_color>
+        <vertical_alignment>1</vertical_alignment>
+      </widget>
+      <widget type="textupdate" version="2.0.0">
+        <name>Cstate Value</name>
+        <pv_name>${UUT}:MODE:CONTINUOUS:STATE</pv_name>
+        <y>20</y>
+        <width>110</width>
+        <background_color>
+          <color name="Background" red="255" green="255" blue="255">
+          </color>
+        </background_color>
+        <format>6</format>
+        <vertical_alignment>1</vertical_alignment>
+        <rules>
+          <rule name="Cstate colors" prop_id="background_color" out_exp="false">
+            <exp bool_exp="pv1&gt;0">
+              <value>
+                <color red="255" green="0" blue="0">
+                </color>
+              </value>
+            </exp>
+            <exp bool_exp="pv0==0">
+              <value>
+                <color red="255" green="0" blue="0">
+                </color>
+              </value>
+            </exp>
+            <exp bool_exp="pv0==1">
+              <value>
+                <color red="255" green="127" blue="0">
+                </color>
+              </value>
+            </exp>
+            <exp bool_exp="pv0==2">
+              <value>
+                <color red="0" green="255" blue="0">
+                </color>
+              </value>
+            </exp>
+            <exp bool_exp="pv0==5">
+              <value>
+                <color red="0" green="234" blue="255">
+                </color>
+              </value>
+            </exp>
+            <pv_name>${UUT}:MODE:CONTINUOUS:STATE</pv_name>
+            <pv_name>${UUT}:MODE:TRANS_ACT:STATE</pv_name>
+          </rule>
+        </rules>
+      </widget>
     </widget>
   </widget>
 </display>
