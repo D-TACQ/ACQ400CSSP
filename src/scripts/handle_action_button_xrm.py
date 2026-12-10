@@ -37,6 +37,7 @@ cmd, target, button_macros = get_target(widget)
 macros.update(button_macros)
 
 carrier, id = macros['UUT'].rsplit('_', 1)
+macros['BASE_UUT'] = macros['UUT']
 macros['UUT'] = "{}_{}".format(carrier, int(id) + 500)
 
 #macros['timestamp'] = str(int(time.time())) # remove?
