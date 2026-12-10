@@ -512,7 +512,7 @@
             <actions>
               <action type="execute">
                 <description>open xrm_launcher.bob</description>
-                <script file="../../../scripts/handle_action_button.py">
+                <script file="../../../scripts/handle_action_button_xrm.py">
                 </script>
               </action>
             </actions>
@@ -532,8 +532,8 @@
                 <exp bool_exp="pvStr1.upper().find(&quot;XRM&quot;) != -1">
                   <value>true</value>
                 </exp>
-                <pv_name>$(UUT):SYS:VERSION:FPGA</pv_name>
-                <pv_name>$(UUT):0:MODEL</pv_name>
+                <pv_name>$(UUT):SYS:VERSION:FPGA1</pv_name>
+                <pv_name>$(UUT):SYS:VERSION:FPGA2</pv_name>
               </rule>
             </rules>
             <tooltip>XRM Launcher</tooltip>
